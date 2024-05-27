@@ -1,7 +1,11 @@
 
-Los integrantes del equipo son:
-Montes Sebastián DNI 29.965.349; seba29m@gmail.com URL:https://github.com/seba29m
-Robledo Tomás DNI 36.235.754; tom.robs.ok@gmail.com URL:https://github.com/tomrobsok
+**Los integrantes del equipo son:**
+
+``Montes Sebastián`` DNI 29.965.349; seba29m@gmail.com 
+URL:https://github.com/seba29m
+
+``Robledo Tomás`` DNI 36.235.754; tom.robs.ok@gmail.com 
+URL:https://github.com/tomrobsok
 
 ``1. Describir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO, Empleados) y si tendrán un contrato con qué cláusulas.******``
 
