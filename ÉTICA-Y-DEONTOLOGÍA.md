@@ -32,4 +32,6 @@ El programador quie cometa una negligencia, el empleador puede acudir a las leye
 
 
 ``8. Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.``
+
+
 Si un cliente decide cambiar de proveedor, es importante mantener la ética y el profesionalismo. El cambio debe ser limpio, ordenado y orgánico. Se debe sostener la confidencialidad y evitar problemas de intereses y retrasos.
