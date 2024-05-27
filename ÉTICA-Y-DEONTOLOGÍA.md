@@ -5,11 +5,14 @@ Robledo Tomás DNI 36.235.754; tom.robs.ok@gmail.com URL:https://github.com/tomr
 
 ``1. Describir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO, Empleados) y si tendrán un contrato con qué cláusulas.******``
 
-
 El grupo estará conformado legalmente como una Sociedad de Responsabilidad Limitada (SRL); para esto es imprescindible efectuar un contrato entre los socios detallando derechos y obligaciones entre las partes. 
-Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión
+
+``2. Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión``
+
 Aquellos profesionales que pertenezcan al Desarrollo de Software derán matricularse ante el Consejo Profesional de Ciencias Informáticas de la Provincia de Córdoba (CPCIPC).
-Si un integrante del grupo no realiza el trámite de matriculación, qué pena le corresponde a nivel provincial.
+
+``3. Si un integrante del grupo no realiza el trámite de matriculación, qué pena le corresponde a nivel provincial.``
+
 Según la ley 7642, la falta de matriculación puede acarrear sanciones administrativas y legales, incluyendo multas y la imposibilidad de ejercer la profesión de manera legal en la provincia. Por ejemplo, el art. 6 indica que las personas no inscriptas en el Consejo con su correspondiente matrícula, será penado por multas en dinero que oscilarán entre diez (10) y quinientas (500) veces el valor del derecho de Inscripción a la matrícula.
 Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían accionar los demás.
 Si un miembro del grupo divulga los datos de la base de datos, los demás pueden tomar medidas legales: iniciar acciones por daños y perjuicios o tomar acciones penales por violación de la privacidad y protección de datos.
