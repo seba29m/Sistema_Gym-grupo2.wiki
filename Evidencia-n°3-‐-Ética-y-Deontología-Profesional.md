@@ -34,6 +34,16 @@ Las obras, incluído el software, están protegidas desde su concepción. Empero
 
 **3. Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.**
 
+En el grupo advertimos que uno de los colaboradores ha estado utilizando el código con fines personales a nivel internacional, por lo tanto citamos a la persona en cuestión y le mostramos como primera medida el acuerdo de confidencialidad firmado.
+Como el delito fue a nivel internacional, recurrimos al Convenio de Budapest, dado que legisla sobre delitos relacionados con la confidencialidad, la integridad y la disponibilidad de los datos y sistemas informáticos:
+
+- Acceso ilícito a un sistema informático.
+
+- Interceptación ilícita de datos.
+
+- Interferencia en datos (alteración, destrucción, eliminación o deterioro de datos informáticos).
+
+- Interferencia en sistemas (obstrucción grave del funcionamiento de un sistema informático).
 
 **4. Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.**
 
