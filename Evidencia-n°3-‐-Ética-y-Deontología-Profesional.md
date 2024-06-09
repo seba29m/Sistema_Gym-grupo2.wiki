@@ -59,5 +59,19 @@ Objetivos Principales del Convenio de Budapest son:
 
 **5. Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales.**
 
+La implementación de medidas de seguridad para proteger los datos personales según la Ley de Protección de Datos Personales (Ley N.º 25.326) en Argentina requiere que las empresas adopten prácticas y tecnologías que aseguren la confidencialidad, integridad y disponibilidad de los datos personales que manejan. Aquí se describen los pasos clave y las mejores prácticas para cumplir con los requisitos de seguridad establecidos por la ley:
+
+- Evaluar riesgos y desarrollar políticas de seguridad.
+
+- Implementar medidas técnicas y organizativas para proteger los datos.
+
+- Cumplir con la normativa y realizar auditorías periódicas.
+
+- Documentar procedimientos y actividades de tratamiento de datos.
+
+- Notificar brechas de seguridad a las autoridades y afectados.
+
+Siguiendo estos pasos y mejores prácticas, la empresa puede asegurar que están protegiendo adecuadamente los datos personales en cumplimiento con la Ley de Protección de Datos Personales.
+
 
 **6. Si un usuario denuncia a la empresa por divulgación de sus datos personales, a que legislación recurrió el mismo y como se pueden respaldar jurídicamente.**
