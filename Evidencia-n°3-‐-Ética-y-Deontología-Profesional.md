@@ -47,6 +47,15 @@ Como el delito fue a nivel internacional, recurrimos al Convenio de Budapest, da
 
 **4. Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.**
 
+Si los datos de la base de datos son adulterados a nivel internacional, también recurrimos al Convenio de Budapest, formalmente conocido como el Convenio sobre la Ciberdelincuencia,  ya que es un tratado internacional diseñado para abordar los delitos cometidos a través de internet y otras redes informáticas. 
+
+Objetivos Principales del Convenio de Budapest son:
+
+- Harmonización de Legislación: Establecer normas comunes entre los países firmantes para tipificar como delitos ciertos actos ilícitos cometidos a través de redes informáticas. Esto incluye el acceso ilegal, la interferencia en datos y sistemas, la interceptación ilegal, y delitos relacionados con el contenido (como la pornografía infantil).
+
+- Mejora de las Técnicas de Investigación: Promover la adopción de métodos eficaces para investigar y perseguir los delitos informáticos, asegurando que las autoridades competentes tengan las herramientas necesarias para abordar estos crímenes.
+
+- Cooperación Internacional: Facilitar la cooperación internacional en la lucha contra la ciberdelincuencia. Esto incluye la asistencia mutua en la investigación de delitos, la extradición de sospechosos y la rápida preservación y obtención de pruebas electrónicas.
 
 **5. Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales.**
 
