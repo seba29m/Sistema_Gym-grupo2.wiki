@@ -75,3 +75,6 @@ Siguiendo estos pasos y mejores prácticas, la empresa puede asegurar que están
 
 
 **6. Si un usuario denuncia a la empresa por divulgación de sus datos personales, a que legislación recurrió el mismo y como se pueden respaldar jurídicamente.**
+
+Si un usuario denuncia a una empresa por la divulgación de sus datos personales en Argentina, la legislación a la que recurre es principalmente la Ley de Protección de Datos Personales (Ley N.º 25.326). Esta ley establece los derechos de los titulares de datos personales y las obligaciones de las entidades que tratan estos datos.
+Para respaldarse jurídicamente, la empresa debe demostrar que ha implementado todas las medidas necesarias para proteger los datos personales de acuerdo con la Ley N.º 25.326. Esto incluye obtener el consentimiento informado, implementar medidas de seguridad adecuadas, cumplir con los principios de tratamiento de datos, y responder eficazmente a cualquier incidente de seguridad o denuncia de los usuarios.
